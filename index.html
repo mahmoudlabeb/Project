@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProShop | Premium E-Commerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <header id="main-navbar" class="hidden">
+        <div class="container nav-content">
+            <h1 class="logo">Pro<span>Shop</span></h1>
+            <nav>
+                <a href="#" id="nav-home">Home</a>
+                <a href="#" id="nav-contact">Contact</a>
+                <a href="#" id="nav-cart">
+                    <i class="fas fa-shopping-cart"></i> Cart 
+                    <span id="cart-badge" class="badge">0</span>
+                </a>
+                <span id="nav-username" class="user-greeting">User</span>
+                <a href="#" id="nav-logout" class="logout-btn">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="login-view" class="view-section active">
+            <div class="auth-box">
+                <h2>Welcome Back</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <input type="email" id="login-email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="login-password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Login</button>
+                    <p class="switch-auth">Don't have an account? <a href="#" id="go-to-register">Register here</a></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="register-view" class="view-section hidden">
+            <div class="auth-box">
+                <h2>Create Account</h2>
+                <form id="register-form">
+                    <div class="form-group">
+                        <input type="text" id="reg-name" placeholder="Full Name (Min 3 chars)" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="reg-email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="reg-password" placeholder="Password (Min 6 chars)" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="reg-confirm" placeholder="Confirm Password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Register</button>
+                    <p class="switch-auth">Already have an account? <a href="#" id="go-to-login">Login here</a></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="home-view" class="view-section hidden">
+            <div class="slider-container">
+                <img id="main-slider" src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1200&q=80" alt="Special Offers">
+                <div class="slider-controls">
+                    <button id="prev-slide"><i class="fas fa-chevron-left"></i></button>
+                    <button id="next-slide"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <h2 class="section-title">Discover Our Products</h2>
+            
+            <div class="store-layout">
+                <aside class="sidebar">
+                    <h3>Categories</h3>
+                    <ul class="filter-list">
+                        <li><button class="filter-btn active" data-filter="all"><i class="fas fa-th-large"></i> All Collection</button></li>
+                        <li><button class="filter-btn" data-filter="electronics"><i class="fas fa-laptop"></i> Electronics</button></li>
+                        <li><button class="filter-btn" data-filter="fashion"><i class="fas fa-tshirt"></i> Fashion</button></li>
+                        <li><button class="filter-btn" data-filter="watches"><i class="fas fa-clock"></i> Watches</button></li>
+                        <li><button class="filter-btn" data-filter="gaming"><i class="fas fa-gamepad"></i> Gaming</button></li>
+                        <li><button class="filter-btn" data-filter="accessories"><i class="fas fa-glasses"></i> Accessories</button></li>
+                    </ul>
+                    <h3 style="margin-top: 20px;">Sort By Price</h3>
+                    <select id="sort-select" class="sort-select">
+                        <option value="default">Default</option>
+                        <option value="price-low">Low to High</option>
+                        <option value="price-high">High to Low</option>
+                    </select>
+                </aside>
+
+                <div class="products-grid" id="products-container"></div>
+            </div>
+        </section>
+
+        <section id="product-details-view" class="view-section hidden">
+            <button id="back-to-home" class="btn btn-secondary mb-2"><i class="fas fa-arrow-left"></i> Back to Store</button>
+            <div class="details-layout" id="details-container"></div>
+        </section>
+
+        <section id="cart-view" class="view-section hidden">
+            <h2 class="section-title">Shopping Cart</h2>
+            <div class="cart-layout">
+                <div class="cart-items-list" id="cart-container"></div>
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+                    <p class="total-row">Total: $<span id="cart-total">0.00</span></p>
+                    <button id="checkout-btn" class="btn btn-primary btn-block mt-2"><i class="fas fa-credit-card"></i> Proceed to Checkout</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-view" class="view-section hidden">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-layout">
+                <div class="contact-info box">
+                    <h3>Get in Touch</h3>
+                    <p>We'd love to hear from you. Our team is always here to chat.</p>
+                    <div class="info-item"><i class="fas fa-map-marker-alt"></i> 123 Premium Street, Silicon Valley, CA</div>
+                    <div class="info-item"><i class="fas fa-envelope"></i> support@proshop.com</div>
+                    <div class="info-item"><i class="fas fa-phone"></i> +1 (555) 123-4567</div>
+                    <div class="info-item"><i class="fas fa-clock"></i> Mon-Fri: 9:00 AM - 6:00 PM</div>
+                </div>
+                <div class="contact-form box">
+                    <h3>Send us a Message</h3>
+                    <form id="contact-form-element">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="How can we help you?" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="order-success-view" class="view-section hidden text-center">
+            <div class="success-box">
+                <i class="fas fa-check-circle success-icon"></i>
+                <h2>Payment Successful!</h2>
+                <p>Thank you for choosing ProShop. Your order is being processed.</p>
+                <button id="continue-shopping" class="btn btn-primary mt-2">Continue Shopping</button>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer" class="hidden">
+        <div class="container text-center">
+            <p>&copy; 2026 ProShop. Built with Vanilla JS.</p>
+            <button id="scroll-top" class="btn-scroll" style="margin-top: 10px; padding: 5px 10px; cursor: pointer;">
+                <i class="fas fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[
+    { "id": 1, "name": "MacBook Pro M2", "price": 2499, "category": "electronics", "rating": 5, "badge": "New", "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80" },
+    { "id": 2, "name": "iPhone 14 Pro", "price": 1099, "category": "electronics", "rating": 4.8, "badge": "Hot", "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80" },
+    { "id": 3, "name": "Sony Headphones", "price": 349, "category": "electronics", "rating": 4.9, "badge": "Sale", "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&q=80" },
+    { "id": 4, "name": "Nike Air Max", "price": 150, "category": "fashion", "rating": 4.5, "badge": "Popular", "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" },
+    { "id": 5, "name": "Classic Denim Jacket", "price": 85, "category": "fashion", "rating": 4.2, "badge": null, "image": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=600&q=80" },
+    { "id": 6, "name": "Urban Street Hoodie", "price": 60, "category": "fashion", "rating": 4.7, "badge": "Sale", "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80" },
+    { "id": 7, "name": "Rolex Submariner", "price": 9500, "category": "watches", "rating": 5, "badge": "Premium", "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600&q=80" },
+    { "id": 8, "name": "Minimalist Leather Watch", "price": 120, "category": "watches", "rating": 4.3, "badge": null, "image": "https://images.unsplash.com/photo-1508656919611-996da5e871a5?w=600&q=80" },
+    { "id": 9, "name": "Smart Watch Series 8", "price": 400, "category": "watches", "rating": 4.6, "badge": "New", "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600&q=80" },
+    { "id": 10, "name": "PS5 Console", "price": 499, "category": "gaming", "rating": 4.9, "badge": "Hot", "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=600&q=80" },
+    { "id": 11, "name": "Razer Gaming Mouse", "price": 80, "category": "gaming", "rating": 4.4, "badge": null, "image": "https://images.unsplash.com/photo-1527814050087-379381547961?w=600&q=80" },
+    { "id": 12, "name": "Ray-Ban Aviator", "price": 160, "category": "accessories", "rating": 4.8, "badge": "Classic", "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80" },
+    { "id": 13, "name": "Premium Leather Wallet", "price": 55, "category": "accessories", "rating": 4.5, "badge": "Sale", "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600&q=80" },
+    { "id": 14, "name": "Professional Makeup Set", "price": 90, "category": "accessories", "rating": 4.6, "badge": null, "image": "https://images.unsplash.com/photo-1596462502278-27bf85033e5a?w=600&q=80" }
+]
